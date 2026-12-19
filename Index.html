@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A starter website built with HTML, CSS and JavaScript." />
+  <title>My Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAVBAR ============ -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">MyBrand</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode">🌙</button>
+        <button id="menuToggle" class="icon-btn menu-btn" aria-label="Open menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <h1>Build something <span class="accent">amazing</span> today</h1>
+        <p>A clean, responsive starter template you can customise for a portfolio, business, blog or any project.</p>
+        <div class="hero-buttons">
+          <a href="#services" class="btn btn-primary">Explore</a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container about-grid reveal">
+        <div>
+          <h2>About Us</h2>
+          <p>Write a short introduction here. Say who you are, what you do, and why visitors should care. Keep it simple and friendly.</p>
+          <p>Replace this text, the colours in <code>style.css</code>, and the images to make the site your own.</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><span class="count" data-target="120">0</span><small>Projects</small></div>
+          <div class="stat"><span class="count" data-target="45">0</span><small>Clients</small></div>
+          <div class="stat"><span class="count" data-target="8">0</span><small>Awards</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="section alt">
+      <div class="container">
+        <h2 class="center">Our Services</h2>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-icon">💻</div>
+            <h3>Web Design</h3>
+            <p>Modern, responsive layouts that look great on every screen.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">⚙️</div>
+            <h3>Development</h3>
+            <p>Fast, clean code using HTML, CSS and JavaScript.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">🚀</div>
+            <h3>Deployment</h3>
+            <p>Publish your site online with GitHub Pages or Netlify.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container narrow reveal">
+        <h2 class="center">Contact</h2>
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+            <small class="error"></small>
+          </div>
+          <button type="submit" class="btn btn-primary full">Send Message</button>
+          <p id="formStatus" class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> MyBrand. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html> 
